@@ -1,0 +1,11 @@
+1. 上传 PowerH2Replay。运行完整实验前，把本地同级目录 PowerH2Replay_输入数据/data/ 放到服务器工程根目录下。
+   如需续跑，将对应作业的 results/ 从本地实验归档或服务器备份放回工程根目录，然后进入 PowerH2Replay。
+
+2. 提交完整实验：
+
+python run.py
+
+3. 查看 results/train.out。出现 results/extension/COMPLETED 后，下载整个 results/extension/。
+   如因时限中断，保留 results/，作业退出后重新执行第 2 步。
+
+若登录节点提示找不到 python，先加载 miniforge3/24.1 模块。

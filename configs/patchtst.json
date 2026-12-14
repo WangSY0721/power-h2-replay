@@ -1,0 +1,21 @@
+{
+  "train_years": [2025, 2030, 2035, 2040, 2045, 2050, 2055, 2060, 2065, 2070],
+  "val_years": [2075, 2080, 2085],
+  "test_years": [2090, 2095, 2100],
+  "context": 168,
+  "horizon": 24,
+  "patch_lengths": [16],
+  "channel_mixing": false,
+  "d_model": 64,
+  "heads": 4,
+  "layers": 2,
+  "dropout": 0.1,
+  "quantiles": [0.1, 0.5, 0.9],
+  "batch_size": 64,
+  "epochs": 30,
+  "patience": 5,
+  "lr": 0.0003,
+  "train_stride": 1,
+  "eval_stride": 1,
+  "seed": 42
+}

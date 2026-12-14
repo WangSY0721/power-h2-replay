@@ -1,0 +1,13 @@
+{
+  "model": "single_level",
+  "comparison_model": "single",
+  "ordinary_starts": [336, 2352, 4536, 6720],
+  "hours": 168,
+  "storage_hours": [0, 24],
+  "scenarios": 12,
+  "alpha": 0.8,
+  "seed": 42,
+  "inventory_values": [0, 100, 500],
+  "shortfall_cost": 1000,
+  "sensitivity_shortfall_cost": 500
+}
